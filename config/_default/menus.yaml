@@ -19,6 +19,9 @@ main:
   - name: FAQ
     weight: 17
     url: 'faq'
+  - name: Documentation
+    weight: 40
+    url: 'https://oscar-project.github.io/documentation'
   - name: Publications
     url: '#featured'
     weight: 20
